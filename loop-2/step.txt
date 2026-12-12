@@ -1,1 +1,22 @@
 
+Build a complete e-commerce application.
+
+Use Flask, SQLite and responsive HTML.
+
+Include:
+- User registration and login
+- Product management
+- Shopping cart
+- Checkout
+- Admin dashboard
+- REST APIs
+- Automated tests
+- Dockerfile
+- Docker Compose
+
+Create all actual project files.
+Run the application in your isolated environment.
+Execute the tests.
+Fix errors automatically and rerun tests.
+Perform a security review.
+Prepare the final deployment package.
